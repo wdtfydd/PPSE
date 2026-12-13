@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ppse"
+version = "0.1.0"
+description = "Pedestrian Pose and Shape Estimation"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["torch>=1.11", "numpy>=1.21", "PyYAML>=6"]
+
+[tool.setuptools]
+packages = ["ppse"]
+
+[tool.setuptools.package-data]
+ppse = ["LICENSE.upstream"]

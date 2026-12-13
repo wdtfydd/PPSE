@@ -1,0 +1,2 @@
+model: {hidden: 16, layers: 2, channels: 12, width: 16, heads: 2}
+loss: {smpl: 1.0, joints: 1.0, local: 0.001, full: 0.001}

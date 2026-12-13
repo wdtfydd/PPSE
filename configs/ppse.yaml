@@ -1,0 +1,11 @@
+model:
+  hidden: 512
+  layers: 3
+  channels: 1280
+  width: 1024
+  heads: 8
+  fusion: vmfca
+  kalman: true
+  filter_options: {threshold: 0.3, q: 3000.0, r: 9.0, max_gap: 0.5}
+  global_motion: false
+loss: {smpl: 1.0, joints: 1.0, local: 0.001, full: 0.001}
